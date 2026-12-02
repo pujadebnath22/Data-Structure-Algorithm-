@@ -3,7 +3,7 @@
 Platform: LeetCode  
 Difficulty: Medium  
 Language: Java  
-Problem Link: https://leetcode.com/problems/zigzag-conversion/submissions/2208212795/  
+Problem Link: https://leetcode.com/problems/reverse-integer/submissions/2208213184/  
 Submitted At: 2026-12-02
 
 ---
