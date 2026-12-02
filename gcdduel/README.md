@@ -2,7 +2,7 @@
 
 Platform: CodeChef  
 Difficulty: Practice  
-Language: Go to Top  
+Language: C++  
 Problem Link: https://www.codechef.com/START267B/problems/GCDDUEL  
 Submitted At: 2026-12-02
 
